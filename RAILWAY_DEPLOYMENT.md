@@ -1,441 +1,222 @@
 # Railway Deployment Guide
 
-This guide explains how to deploy the pptxGeneration_alpha Docker application to Railway.
+Quick guide for deploying the PPTX Generation application to Railway.
 
-## Prerequisites
+## Repository Structure
 
-1. **Railway Account**: Sign up at [railway.app](https://railway.app)
-2. **GitHub Repository**: Your code should be in a GitHub repository
-3. **Railway CLI** (optional): `npm install -g @railway/cli`
-
-## Architecture on Railway
-
-Railway will deploy both services:
-- **Backend**: FastAPI application (port 8000)
-- **Frontend**: Nginx serving React app (port 80)
-
-## Step-by-Step Deployment
-
-### 1. Prepare Your Repository
-
-**A. Create a GitHub Repository**
-
-```bash
-cd /Users/joseguardo/Desktop/NITIDO/testapps/pptxGeneration_alpha
-git init
-git add .
-git commit -m "Initial commit for Railway deployment"
-git remote add origin https://github.com/YOUR_USERNAME/pptxGeneration_alpha.git
-git push -u origin main
+This repository is self-contained with the following structure:
+```
+TestApp/
+├── backend/          # FastAPI backend
+│   └── Dockerfile
+├── frontend/         # React frontend
+│   └── Dockerfile
+├── tools/            # Bundled tools package
+├── railway.toml      # Railway config (backend)
+└── docker-compose.yml
 ```
 
-**Important**: The build context needs to be `/NITIDO/` not `/pptxGeneration_alpha/`, so you need to **push the entire NITIDO directory** or restructure.
+## Quick Deployment Steps
 
-**Option A - Push NITIDO directory (Recommended)**:
-```bash
-cd /Users/joseguardo/Desktop/NITIDO
-git init
-git add testapps/pptxGeneration_alpha tools .dockerignore
-git commit -m "Railway deployment setup"
-git remote add origin https://github.com/YOUR_USERNAME/nitido-pptx.git
-git push -u origin main
-```
+### 1. Create Railway Project
 
-### 2. Create Railway Project
+1. Go to [railway.app](https://railway.app) and sign in
+2. Click **"New Project"** → **"Deploy from GitHub repo"**
+3. Select `joseguardo/TestApp`
 
-**Via Railway Dashboard:**
+### 2. Configure Backend Service
 
-1. Go to [railway.app/new](https://railway.app/new)
-2. Click "Deploy from GitHub repo"
-3. Select your repository
-4. Railway will detect Docker configuration
+Railway will automatically detect `railway.toml` and create the backend service.
 
-**Via Railway CLI:**
+**Set Environment Variables:**
+- Go to your backend service → **Variables** tab
+- Add these variables:
+  ```
+  OPENAI_API_KEY=your_openai_api_key_here
+  ENVIRONMENT=production
+  ```
 
-```bash
-railway login
-railway init
-railway link
-```
+**Note:** `PORT` is automatically set by Railway.
 
-### 3. Configure Backend Service
+### 3. Configure Frontend Service
 
-**A. Create `railway.json` for Backend**
+Create a second service for the frontend:
 
-Create this file at `/testapps/pptxGeneration_alpha/backend/railway.json`:
+1. In your Railway project, click **"+ New"** → **"Service"**
+2. Select **"GitHub Repo"** → Same repo (`joseguardo/TestApp`)
+3. Configure:
+   - **Root Directory**: Leave empty
+   - **Build Command**: Use Dockerfile
+   - **Dockerfile Path**: `frontend/Dockerfile`
 
-```json
-{
-  "build": {
-    "builder": "DOCKERFILE",
-    "dockerfilePath": "testapps/pptxGeneration_alpha/backend/Dockerfile",
-    "dockerContext": "."
-  },
-  "deploy": {
-    "startCommand": "uvicorn app.main:app --host 0.0.0.0 --port $PORT",
-    "healthcheckPath": "/health",
-    "healthcheckTimeout": 100,
-    "restartPolicyType": "ON_FAILURE",
-    "restartPolicyMaxRetries": 10
-  }
-}
-```
+**Set Build Arguments:**
+- Add this build-time variable:
+  ```
+  VITE_API_URL=https://your-backend-url.railway.app
+  ```
+  (Replace with your actual backend URL from step 2)
 
-**B. Set Environment Variables**
+### 4. Update Backend CORS
 
-In Railway dashboard, add these variables for the backend service:
+Once frontend is deployed:
+1. Note the frontend URL (e.g., `https://your-frontend.railway.app`)
+2. Update backend environment variables:
+   ```
+   ALLOWED_ORIGINS=https://your-frontend.railway.app
+   ```
 
-```bash
-OPENAI_API_KEY=your_openai_api_key_here
-ENVIRONMENT=production
-PORT=8000
-PYTHONUNBUFFERED=1
-```
+### 5. Deploy!
 
-**C. Add Persistent Volume**
+Railway will automatically build and deploy both services. Check the logs for any errors.
 
-Railway provides persistent volumes:
-1. In Railway dashboard → Backend service → Settings
-2. Click "Volumes"
-3. Add volume: `/NITIDO/testapps/pptxGeneration_alpha/backend/storage`
-4. Set size: 1GB (or more as needed)
+---
 
-### 4. Configure Frontend Service
+## Configuration Files
 
-**A. Create `railway.json` for Frontend**
-
-Create this file at `/testapps/pptxGeneration_alpha/frontend/railway.json`:
-
-```json
-{
-  "build": {
-    "builder": "DOCKERFILE",
-    "dockerfilePath": "testapps/pptxGeneration_alpha/frontend/Dockerfile",
-    "dockerContext": "."
-  },
-  "deploy": {
-    "startCommand": "nginx -g 'daemon off;'",
-    "healthcheckPath": "/health",
-    "restartPolicyType": "ON_FAILURE"
-  }
-}
-```
-
-**B. Update Frontend Dockerfile for Railway**
-
-Railway assigns random ports, but nginx expects port 80. Update the frontend Dockerfile:
-
-```dockerfile
-# Add this near the end, before CMD
-ENV PORT=80
-EXPOSE $PORT
-
-# Update nginx config to use PORT variable (or keep as 80 and Railway will proxy)
-```
-
-**C. Set Build Arguments**
-
-Set the API URL to point to backend service:
-```bash
-VITE_API_URL=${{BACKEND_SERVICE.RAILWAY_PUBLIC_URL}}
-```
-
-### 5. Update Backend for Railway Port
-
-Railway assigns dynamic ports via `$PORT` environment variable. Update the backend startup:
-
-**Option A: Update Dockerfile CMD** (Recommended)
-
-Edit `/testapps/pptxGeneration_alpha/backend/Dockerfile`:
-
-```dockerfile
-# Change from:
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
-
-# To:
-CMD uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}
-```
-
-**Option B: Use Railway Start Command**
-
-In Railway dashboard → Backend → Settings → Start Command:
-```bash
-uvicorn app.main:app --host 0.0.0.0 --port $PORT
-```
-
-### 6. Handle Build Context Issue
-
-Since your Dockerfiles expect the NITIDO directory as context, you have two options:
-
-**Option A: Modify docker-compose.yml for Railway**
-
-Create `/railway.toml`:
-
+### railway.toml (Backend - Already Configured)
 ```toml
 [build]
 builder = "dockerfile"
-dockerfilePath = "testapps/pptxGeneration_alpha/backend/Dockerfile"
+dockerfilePath = "backend/Dockerfile"
 
 [deploy]
 startCommand = "uvicorn app.main:app --host 0.0.0.0 --port $PORT"
-```
-
-**Option B: Restructure for Railway**
-
-Create two separate Railway services with individual Dockerfiles that don't require parent context.
-
-### 7. Deploy to Railway
-
-**Via Dashboard:**
-1. Push code to GitHub
-2. Railway auto-deploys on push
-3. Check deployment logs
-
-**Via CLI:**
-```bash
-railway up
-```
-
-### 8. Configure Custom Domain (Optional)
-
-1. Railway provides a free `.railway.app` domain
-2. Add custom domain in Settings → Domains
-3. Update DNS records as instructed
-
-## Railway-Specific Configuration Files
-
-### Create `railway.toml` (Root of Project)
-
-```toml
-[build]
-builder = "dockerfile"
-
-[deploy]
-numReplicas = 1
 healthcheckPath = "/health"
 healthcheckTimeout = 100
 restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 10
 ```
 
-### Create `.railwayignore`
+### Frontend Configuration (Manual)
+Since Railway doesn't support multiple service definitions in one railway.toml, configure the frontend manually in the dashboard as described in Step 3.
 
-```
-.git
-.gitignore
-node_modules
-__pycache__
-*.pyc
-.env
-*.log
-.DS_Store
-.vscode
-.idea
-```
+---
 
-## Important Railway Considerations
-
-### 1. **Multi-Service Deployment**
-
-Railway treats each Dockerfile as a separate service. You'll need to:
-
-**Option A: Monorepo with Multiple Services**
-- Create two services in Railway dashboard
-- Point both to same GitHub repo
-- Configure different Dockerfile paths
-
-**Option B: Separate Repositories**
-- Split frontend and backend into separate repos
-- Deploy as independent Railway services
-
-### 2. **Service Communication**
-
-Backend and frontend need to communicate:
+## Alternative: Using Railway CLI
 
 ```bash
-# Frontend needs backend URL
-VITE_API_URL=https://your-backend.railway.app
+# Install Railway CLI
+npm install -g @railway/cli
 
-# Or use Railway's internal DNS
-VITE_API_URL=${{BACKEND_SERVICE.RAILWAY_PRIVATE_DOMAIN}}
+# Login
+railway login
+
+# Link to project
+railway link
+
+# Deploy backend
+railway up
+
+# Create frontend service (via dashboard)
 ```
 
-### 3. **Storage Persistence**
-
-Railway volumes persist data across deployments:
-- Backend storage: Use Railway volume
-- File uploads persist
-- Database: Consider Railway PostgreSQL plugin
-
-### 4. **Costs**
-
-Railway pricing:
-- **Starter Plan**: $5/month (500 hours)
-- **Developer Plan**: $20/month (included resources)
-- Volume storage: Additional cost
-
-## Deployment Workflow
-
-### Initial Deployment
-
-```bash
-# 1. Ensure code is committed
-git add .
-git commit -m "Railway deployment configuration"
-git push origin main
-
-# 2. Railway auto-deploys
-# Monitor at: railway.app/project/your-project
-
-# 3. Check logs
-railway logs --service backend
-railway logs --service frontend
-```
-
-### Updates
-
-```bash
-# Railway auto-deploys on git push
-git add .
-git commit -m "Update application"
-git push origin main
-```
+---
 
 ## Environment Variables Reference
 
 ### Backend Service
-
-| Variable | Value | Required |
-|----------|-------|----------|
-| `OPENAI_API_KEY` | Your OpenAI API key | Yes |
-| `ENVIRONMENT` | `production` | Yes |
-| `PORT` | Assigned by Railway | Auto |
-| `PYTHONUNBUFFERED` | `1` | Recommended |
-| `RAILWAY_STATIC_URL` | Auto-assigned | Auto |
+| Variable | Description | Required | Example |
+|----------|-------------|----------|---------|
+| `OPENAI_API_KEY` | OpenAI API key | Yes | `sk-...` |
+| `ENVIRONMENT` | Environment mode | No | `production` |
+| `ALLOWED_ORIGINS` | CORS allowed origins | Yes | `https://frontend.railway.app` |
+| `PORT` | Port (auto-set by Railway) | Auto | `8000` |
 
 ### Frontend Service
+| Variable | Description | Required | Example |
+|----------|-------------|----------|---------|
+| `VITE_API_URL` | Backend API URL | Yes | `https://backend.railway.app` |
 
-| Variable | Value | Required |
-|----------|-------|----------|
-| `VITE_API_URL` | Backend service URL | Yes |
-| `PORT` | `80` | Yes |
+---
 
 ## Troubleshooting
 
-### Build Fails: "Cannot find tools directory"
+### Build Error: "Dockerfile does not exist"
+**Problem:** Wrong Dockerfile path
 
-**Problem**: Build context is wrong
+**Solution:**
+- For backend: Ensure `dockerfilePath = "backend/Dockerfile"` in railway.toml
+- For frontend: Set Dockerfile path to `frontend/Dockerfile` in Railway dashboard
 
-**Solution**:
-1. Ensure entire NITIDO directory is in repo
-2. Update Dockerfile paths to be relative to repo root
-3. Set correct `dockerContext` in railway.json
+### Build Error: "Cannot find tools directory"
+**Problem:** Build context issue
 
-### Backend Unreachable from Frontend
+**Solution:** The Dockerfiles expect the repository root as build context. Railway automatically uses the repo root, so this should work. If not:
+1. Check that `tools/` directory exists in your repo
+2. Verify Dockerfile COPY commands: `COPY tools/ /app/tools/`
 
-**Problem**: CORS or network configuration
+### Frontend Can't Reach Backend
+**Problem:** CORS or incorrect API URL
 
-**Solution**:
-1. Verify CORS allows Railway domains
-2. Use Railway's internal networking: `${{SERVICE_NAME.RAILWAY_PRIVATE_DOMAIN}}`
-3. Check backend logs for connection attempts
+**Solution:**
+1. Verify `VITE_API_URL` matches backend Railway URL
+2. Update backend `ALLOWED_ORIGINS` to include frontend URL
+3. Check both services are running in Railway dashboard
 
-### Storage Not Persisting
+### "Port already in use"
+**Problem:** Hardcoded port
 
-**Problem**: Volume not mounted
-
-**Solution**:
-1. Add volume in Railway dashboard
-2. Mount to `/NITIDO/testapps/pptxGeneration_alpha/backend/storage`
-3. Verify permissions in Dockerfile
-
-### Port Binding Error
-
-**Problem**: Hardcoded ports
-
-**Solution**:
-```bash
-# Use Railway's PORT variable
+**Solution:** Railway assigns ports via `$PORT` env var. This is already handled in the Dockerfile:
+```dockerfile
 CMD uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}
 ```
 
-## Alternative: Single Service Deployment
+---
 
-Deploy as single service using nginx as reverse proxy:
+## Storage Persistence
 
-1. Create combined Dockerfile
-2. Use nginx to proxy `/api` to backend
-3. Serve frontend static files
-4. Single Railway service (simpler, cheaper)
+Railway provides persistent volumes:
 
-## Monitoring & Logs
+1. In backend service → **Settings** → **Volumes**
+2. Click **"Add Volume"**
+3. Mount path: `/app/backend/storage`
+4. Size: 1GB (or more as needed)
 
-```bash
-# View logs
-railway logs
+This persists uploaded templates and generated files across deployments.
 
-# Specific service
-railway logs --service backend
+---
 
-# Follow logs
-railway logs --follow
+## Monitoring
 
-# Metrics
-railway status
-```
+- **Logs**: View in Railway dashboard under each service
+- **Metrics**: Railway shows CPU, memory, and network usage
+- **Health Checks**: Backend has `/health` endpoint
 
-## Scaling
+---
 
-Railway auto-scales within plan limits:
-```bash
-# Scale replicas (Pro plan)
-railway scale --replicas 2
-```
+## Cost Estimate
 
-## Backup Strategy
+Railway pricing (as of 2024):
+- **Hobby Plan**: $5/month (500 hours + $5 credit)
+- **Pro Plan**: $20/month (more resources)
+- **Volume Storage**: ~$0.25/GB/month
 
-Railway doesn't auto-backup volumes:
+Two services (backend + frontend) on Hobby plan ≈ $10-15/month
 
-```bash
-# SSH into service
-railway run bash
-
-# Manual backup
-tar czf backup.tar.gz /NITIDO/testapps/pptxGeneration_alpha/backend/storage
-
-# Download via Railway CLI
-railway run cat backup.tar.gz > local-backup.tar.gz
-```
+---
 
 ## Production Checklist
 
-- [ ] All environment variables set
-- [ ] OPENAI_API_KEY configured
-- [ ] Volume mounted for storage
-- [ ] CORS configured correctly
-- [ ] Health checks working
+- [ ] Backend service deployed and running
+- [ ] Frontend service deployed and running
+- [ ] `OPENAI_API_KEY` environment variable set
+- [ ] `ALLOWED_ORIGINS` includes frontend URL
+- [ ] `VITE_API_URL` points to backend URL
+- [ ] Health checks passing
+- [ ] Persistent volume mounted (optional)
 - [ ] Custom domain configured (optional)
-- [ ] Monitoring enabled
-- [ ] Backup strategy in place
-- [ ] Logs reviewed for errors
 
-## Cost Optimization
-
-1. **Use starter plan** for low traffic
-2. **Optimize image size** (already done with multi-stage builds)
-3. **Use volume efficiently** (set size limits)
-4. **Monitor usage** in Railway dashboard
+---
 
 ## Next Steps
 
-1. Push code to GitHub
-2. Connect Railway to repository
-3. Configure environment variables
-4. Deploy and test
-5. Monitor logs and metrics
-6. Set up custom domain
+1. Deploy and test the application
+2. Set up custom domain (optional)
+3. Configure monitoring and alerts
+4. Set up GitHub auto-deploy workflow
 
 ## Support
 
 - Railway Docs: [docs.railway.app](https://docs.railway.app)
 - Railway Discord: [discord.gg/railway](https://discord.gg/railway)
-- Railway Status: [status.railway.app](https://status.railway.app)
+- GitHub Issues: [github.com/joseguardo/TestApp/issues](https://github.com/joseguardo/TestApp/issues)
