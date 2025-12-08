@@ -33,6 +33,10 @@ RUN pip install --no-cache-dir -r /app/backend/requirements.txt
 # Copy backend application code
 COPY backend/app /app/backend/app
 
+# Copy startup script
+COPY backend/start.sh /app/backend/start.sh
+RUN chmod +x /app/backend/start.sh
+
 # Create storage directories
 RUN mkdir -p /app/backend/storage/templates \
     /app/backend/storage/analyses \
@@ -49,6 +53,6 @@ WORKDIR /app/backend
 EXPOSE 8000
 ENV PORT=8000
 
-# Run the application
-# Use shell form to support environment variable substitution
-CMD uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}
+# Run the application using startup script
+# This ensures $PORT environment variable is properly expanded
+CMD ["/app/backend/start.sh"]
