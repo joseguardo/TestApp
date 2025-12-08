@@ -14,8 +14,7 @@ RUN apt-get update && apt-get install -y \
 # Copy and install tools package first
 # This leverages Docker layer caching since tools changes less frequently
 COPY tools/requirements.txt /tmp/tools-requirements.txt
-RUN grep -v "git+https://github.com/NitidoTech" /tmp/tools-requirements.txt > /tmp/tools-requirements-filtered.txt || cat /tmp/tools-requirements.txt > /tmp/tools-requirements-filtered.txt && \
-    pip install --no-cache-dir -r /tmp/tools-requirements-filtered.txt
+RUN pip install --no-cache-dir -r /tmp/tools-requirements.txt
 
 COPY tools/setup.py /tmp/tools/setup.py
 COPY tools/src /tmp/tools/src
