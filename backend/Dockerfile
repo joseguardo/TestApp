@@ -45,13 +45,9 @@ RUN chmod -R 755 /app/backend/storage
 # Set working directory
 WORKDIR /app/backend
 
-# Expose port (Render will assign via $PORT env var)
+# Expose port (Railway/Render will assign via $PORT env var)
 EXPOSE 8000
 ENV PORT=8000
-
-# Health check
-HEALTHCHECK --interval=30s --timeout=10s --start-period=5s --retries=3 \
-    CMD python -c "import requests; requests.get('http://localhost:8000/health')" || exit 1
 
 # Run the application
 # Use shell form to support environment variable substitution
