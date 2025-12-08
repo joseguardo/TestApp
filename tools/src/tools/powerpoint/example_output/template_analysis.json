@@ -1,0 +1,121 @@
+{
+  "template_path": "/Users/joseguardo/Desktop/NITIDO/tools/src/tools/powerpoint/tests/fixtures/simple_template.pptx",
+  "fields": [
+    {
+      "template": "title",
+      "description": "Main title of the presentation",
+      "example": "Annual Report 2024",
+      "style": {
+        "font_name": "Arial",
+        "font_size": 44.0,
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "color_rgb": [
+          0,
+          51,
+          102
+        ],
+        "alignment": "CENTER",
+        "line_spacing": null
+      },
+      "slide_index": 0,
+      "shape_index": 0,
+      "shape_name": "TextBox 1",
+      "original_text": "<template: title, description: Main title of the presentation, example: Annual Report 2024>"
+    },
+    {
+      "template": "subtitle",
+      "description": "Subtitle or date",
+      "example": "Q4 Financial Results",
+      "style": {
+        "font_name": "Arial",
+        "font_size": 24.0,
+        "bold": false,
+        "italic": true,
+        "underline": false,
+        "color_rgb": [
+          89,
+          89,
+          89
+        ],
+        "alignment": "CENTER",
+        "line_spacing": null
+      },
+      "slide_index": 0,
+      "shape_index": 1,
+      "shape_name": "TextBox 2",
+      "original_text": "<template: subtitle, description: Subtitle or date, example: Q4 Financial Results>"
+    },
+    {
+      "template": "section_title",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Calibri",
+        "font_size": 32.0,
+        "bold": true,
+        "italic": false,
+        "underline": false,
+        "color_rgb": [
+          0,
+          0,
+          0
+        ],
+        "alignment": "LEFT",
+        "line_spacing": null
+      },
+      "slide_index": 1,
+      "shape_index": 0,
+      "shape_name": "TextBox 1",
+      "original_text": "<template: section_title>"
+    },
+    {
+      "template": "body_text",
+      "description": "Main content of the slide",
+      "example": "This section covers our key findings and recommendations for the upcoming fiscal year.",
+      "style": {
+        "font_name": "Calibri",
+        "font_size": 18.0,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": [
+          0,
+          0,
+          0
+        ],
+        "alignment": "LEFT",
+        "line_spacing": null
+      },
+      "slide_index": 1,
+      "shape_index": 1,
+      "shape_name": "TextBox 2",
+      "original_text": "<template: body_text, description: Main content of the slide, example: This section covers our key findings and recommendations for the upcoming fiscal year.>"
+    }
+  ],
+  "slide_fields": {
+    "items": [
+      {
+        "template": "title",
+        "description": "Main title of the presentation",
+        "example": "Annual Report 2024"
+      },
+      {
+        "template": "subtitle",
+        "description": "Subtitle or date",
+        "example": "Q4 Financial Results"
+      },
+      {
+        "template": "section_title",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "body_text",
+        "description": "Main content of the slide",
+        "example": "This section covers our key findings and recommendations for the upcoming fiscal year."
+      }
+    ]
+  }
+}

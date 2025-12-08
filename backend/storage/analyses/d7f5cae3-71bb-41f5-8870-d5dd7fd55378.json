@@ -1,0 +1,71 @@
+{
+  "template_path": "/Users/joseguardo/Desktop/NITIDO/testapps/pptxGeneration_alpha/backend/storage/templates/d7f5cae3-71bb-41f5-8870-d5dd7fd55378.docx",
+  "fields": [
+    {
+      "template": "competitive_resources",
+      "description": "Analyze resources and capabilities of H&M. What are its threshold and distinctive resources and capabilities?",
+      "example": null,
+      "style": {
+        "font_name": null,
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": "JUSTIFY",
+        "line_spacing": null,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 2,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 2
+      },
+      "original_text": "<template: competitive_resources, description:Analyze resources and capabilities of H&M. What are its threshold and distinctive resources and capabilities? >"
+    },
+    {
+      "template": "strategy_design_alpha",
+      "description": "What should H&M and CEO Karl-Johan Persson do to sustain and further strengthen H&M\u2019s competitive advantage? What should they do about areas that provide them with only temporary advantages and competitive parity?",
+      "example": null,
+      "style": {
+        "font_name": null,
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": null,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 6,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 6
+      },
+      "original_text": "<template: strategy_design_alpha, description: What should H&M and CEO Karl-Johan Persson do to sustain and further strengthen H&M\u2019s competitive advantage? What should they do about areas that provide them with only temporary advantages and competitive parity?>"
+    }
+  ],
+  "document_fields": {
+    "items": [
+      {
+        "template": "competitive_resources",
+        "description": "Analyze resources and capabilities of H&M. What are its threshold and distinctive resources and capabilities?",
+        "example": null
+      },
+      {
+        "template": "strategy_design_alpha",
+        "description": "What should H&M and CEO Karl-Johan Persson do to sustain and further strengthen H&M\u2019s competitive advantage? What should they do about areas that provide them with only temporary advantages and competitive parity?",
+        "example": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "template_path": "/Users/joseguardo/Desktop/NITIDO/testapps/pptxGeneration_alpha/backend/storage/templates/d15770a5-0aed-407e-8480-ee0824988b74.pptx",
+  "fields": [
+    {
+      "template": "nombre_cliente",
+      "description": "contiene el nombre del cliente",
+      "example": "Empresa S.L",
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": null
+      },
+      "slide_index": 0,
+      "shape_index": 1,
+      "shape_name": "Subt\u00edtulo 2",
+      "original_text": "<template: nombre_cliente, description: contiene el nombre del cliente, example: Empresa S.L>"
+    },
+    {
+      "template": "nombre_proveedor",
+      "description": "contiene el nombre del proveedor",
+      "example": "Proveedor S.L",
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": 16.0,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": null
+      },
+      "slide_index": 0,
+      "shape_index": 2,
+      "shape_name": "Subt\u00edtulo 2",
+      "original_text": "<template: nombre_proveedor, description: contiene el nombre del proveedor, example: Proveedor S.L>"
+    }
+  ],
+  "slide_fields": {
+    "items": [
+      {
+        "template": "nombre_cliente",
+        "description": "contiene el nombre del cliente",
+        "example": "Empresa S.L"
+      },
+      {
+        "template": "nombre_proveedor",
+        "description": "contiene el nombre del proveedor",
+        "example": "Proveedor S.L"
+      }
+    ]
+  }
+}

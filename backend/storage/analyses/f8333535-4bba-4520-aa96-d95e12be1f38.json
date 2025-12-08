@@ -1,0 +1,629 @@
+{
+  "template_path": "/Users/joseguardo/Desktop/NITIDO/testapps/pptxGeneration_alpha/backend/storage/templates/f8333535-4bba-4520-aa96-d95e12be1f38.docx",
+  "fields": [
+    {
+      "template": "titulo_proyecto",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": 22.0,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": "CENTER",
+        "line_spacing": null,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 10,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 10
+      },
+      "original_text": "<template:titulo_proyecto>"
+    },
+    {
+      "template": "fecha",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": "CENTER",
+        "line_spacing": null,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 11,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 11
+      },
+      "original_text": "<template:fecha>"
+    },
+    {
+      "template": "summary",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 42,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 42
+      },
+      "original_text": "<template:summary>"
+    },
+    {
+      "template": "market_size_description",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 48,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 48
+      },
+      "original_text": "<template:market_size_description>"
+    },
+    {
+      "template": "market_competitor_description",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 49,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 49
+      },
+      "original_text": "<template:market_competitor_description>"
+    },
+    {
+      "template": "market_dynamics_description",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 50,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 50
+      },
+      "original_text": "<template:market_dynamics_description>"
+    },
+    {
+      "template": "bargaining_power_of_suppliers",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 62,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 62
+      },
+      "original_text": "<template:bargaining_power_of_suppliers>"
+    },
+    {
+      "template": "bargaining_power_of_customers",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 64,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 64
+      },
+      "original_text": "<template:bargaining_power_of_customers>"
+    },
+    {
+      "template": "competitive_rivalry",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 66,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 66
+      },
+      "original_text": "<template:competitive_rivalry>"
+    },
+    {
+      "template": "threat_of_substitution",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 68,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 68
+      },
+      "original_text": "<template:threat_of_substitution>"
+    },
+    {
+      "template": "threat_of_new_entry",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 70,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 70
+      },
+      "original_text": "<template:threat_of_new_entry>"
+    },
+    {
+      "template": "political",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 81,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 81
+      },
+      "original_text": "<template:political>"
+    },
+    {
+      "template": "economic",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 83,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 83
+      },
+      "original_text": "<template:economic>"
+    },
+    {
+      "template": "social",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 85,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 85
+      },
+      "original_text": "<template:social>"
+    },
+    {
+      "template": "technological",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 87,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 87
+      },
+      "original_text": "<template:technological>"
+    },
+    {
+      "template": "environmental",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": 14.0,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 89,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 89
+      },
+      "original_text": "<template:environmental>"
+    },
+    {
+      "template": "legal",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": 14.0,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 91,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 91
+      },
+      "original_text": "<template:legal>"
+    },
+    {
+      "template": "strategic_advantages",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": 14.0,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 98,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 98
+      },
+      "original_text": "<template:strategic_advantages>"
+    },
+    {
+      "template": "key_industry_advantages",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": 14.0,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 103,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 103
+      },
+      "original_text": "<template:key_industry_advantages>"
+    },
+    {
+      "template": "industry_life_cycle",
+      "description": null,
+      "example": null,
+      "style": {
+        "font_name": "Times New Roman",
+        "font_size": 14.0,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": null,
+        "line_spacing": 2.0,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 107,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 107
+      },
+      "original_text": "<template:industry_life_cycle>"
+    }
+  ],
+  "document_fields": {
+    "items": [
+      {
+        "template": "titulo_proyecto",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "fecha",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "summary",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "market_size_description",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "market_competitor_description",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "market_dynamics_description",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "bargaining_power_of_suppliers",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "bargaining_power_of_customers",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "competitive_rivalry",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "threat_of_substitution",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "threat_of_new_entry",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "political",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "economic",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "social",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "technological",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "environmental",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "legal",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "strategic_advantages",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "key_industry_advantages",
+        "description": null,
+        "example": null
+      },
+      {
+        "template": "industry_life_cycle",
+        "description": null,
+        "example": null
+      }
+    ]
+  }
+}

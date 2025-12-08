@@ -1,0 +1,352 @@
+{
+  "0eef6ed1-838e-4def-b11d-0f06cbcab58c": {
+    "id": "0eef6ed1-838e-4def-b11d-0f06cbcab58c",
+    "name": "TestTemplate",
+    "original_filename": "my_template.pptx",
+    "upload_date": "2025-11-18T17:54:48.939084",
+    "fields_count": 2,
+    "slide_count": 1,
+    "fields": [
+      {
+        "template": "nombre_cliente",
+        "description": "contiene el nombre del cliente",
+        "example": "Empresa S.L"
+      },
+      {
+        "template": "nombre_proveedor",
+        "description": "contiene el nombre del proveedor",
+        "example": "Proveedor S.L"
+      }
+    ],
+    "field_prompts": {
+      "nombre_cliente": {
+        "prompt": "Genera en espa\u00f1ol una \u00fanica oraci\u00f3n completa destinada al campo nombre_cliente que cumpla los siguientes requisitos: 1) Empieza con el nombre legal de la empresa (por ejemplo Empresa S.L. o Tetra Pak). Si desconoces el nombre exacto, usa Empresa S.L. como marcador de posici\u00f3n. 2) Inmediatamente despu\u00e9s del nombre, separado por una coma o un guion, a\u00f1ade una cl\u00e1usula que aporte contexto relevante (rol como \"cliente principal\", sector de actividad o relaci\u00f3n con el proyecto). 3) Tono formal, corporativo y neutral; evita adjetivos promocionales o superlativos no verificados (por ejemplo \"l\u00edder mundial\"). 4) Una sola oraci\u00f3n completa de entre 18 y 30 palabras. 5) Devuelve \u00fanicamente la frase solicitada, sin comillas ni texto adicional ni explicaciones. 6) No inventes informaci\u00f3n no solicitada (direcciones, cifras, fechas, nombres de proyectos reales u otros datos espec\u00edficos).",
+        "file_scope": "selected",
+        "selected_files": [
+          "file-XMUiwhm5ALAuSkSjmzRj5y"
+        ]
+      },
+      "nombre_proveedor": {
+        "prompt": "Name of the industry twice",
+        "file_scope": "global",
+        "selected_files": []
+      }
+    }
+  },
+  "4990bf62-3dcf-44e7-b370-e11d154234a5": {
+    "id": "4990bf62-3dcf-44e7-b370-e11d154234a5",
+    "name": "Strategy Template",
+    "original_filename": "TemplateStrategy.docx",
+    "upload_date": "2025-11-20T17:22:16.566403",
+    "fields_count": 17,
+    "slide_count": 0,
+    "fields": [
+      {
+        "name": "titulo_proyecto",
+        "template": "titulo_proyecto",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "fecha",
+        "template": "fecha",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "summary",
+        "template": "summary",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "market_size_description",
+        "template": "market_size_description",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "market_competitor_description",
+        "template": "market_competitor_description",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "market_dynamics_description",
+        "template": "market_dynamics_description",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "bargaining_power_of_suppliers",
+        "template": "bargaining_power_of_suppliers",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "bargaining_power_of_customers",
+        "template": "bargaining_power_of_customers",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "competitive_rivalry",
+        "template": "competitive_rivalry",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "threat_of_substitution",
+        "template": "threat_of_substitution",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "threat_of_new_entry",
+        "template": "threat_of_new_entry",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "political",
+        "template": "political",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "economic",
+        "template": "economic",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "social",
+        "template": "social",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "technological",
+        "template": "technological",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "environmental",
+        "template": "environmental",
+        "description": null,
+        "example": null
+      },
+      {
+        "name": "legal",
+        "template": "legal",
+        "description": null,
+        "example": null
+      }
+    ],
+    "document_type": "docx",
+    "field_prompts": {
+      "titulo_proyecto": {
+        "prompt": "You will be given a case study text. Extract its single most striking insight and generate one concise, copy\u2011paste\u2011ready report title for the field \"titulo_proyecto\". Output requirements: output exactly one line containing the title only (no extra text, no explanations, no quotes, no punctuation at the end). Use Title Case, professional and compelling tone. Length: 4\u201310 words and no more than 70 characters. Be specific\u2014include the industry, geography, or main strategic angle if present. Avoid colons/subtitles; keep it a single clear headline.",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "fecha": {
+        "prompt": "Ignore the field, just input todays date",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "summary": {
+        "prompt": "Read the supplied CaseStudy and produce a concise, polished executive summary that can be copy\u2011pasted directly into a professional report. Requirements:\n- Format & length: Plain text only, 1 or 2 paragraphs maximum (prefer 1). Combined length must not exceed 120 words.\n- Tone & style: Formal, professional, neutral and authoritative. Use complete sentences, active voice, and no headings, bullets, lists, footnotes or parentheses in the output.\n- Content: Start by naming the subject (e.g., \"The Spanish road freight industry\u2026\"), then summarize the key findings and include the most important quantitative metrics present in the CaseStudy (market size, growth rate, market share, volumes, number of operators, modal share, etc.). State the main structural features, primary risks or opportunities, and close with one brief implication or recommendation if present in the CaseStudy.\n- Accuracy & presentation: Do not invent or assume facts not in the CaseStudy; only use information explicitly stated or clearly implied. Use numerals with units for figures (e.g., \"\u20ac17.9bn\", \"2.6%\", \"260 billion ton\u2011km\") and write \"approximately\" instead of special symbols like \"\u2248\". Ensure sentences are complete and not truncated.\nNow generate the summary.",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "market_size_description": {
+        "prompt": "What is the Market Size of the industry described in the CaseStudy?\nGenerate a pargraph on it",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "market_competitor_description": {
+        "prompt": "What is the Competitor Overview of the industry described in the CaseStudy?\nGenerate a pargraph on it",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "market_dynamics_description": {
+        "prompt": "What are the Market Dynamics of the industry described in the CaseStudy?\nGenerate a pargraph on it",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "bargaining_power_of_suppliers": {
+        "prompt": "What are the Bargaining Power of Suppliers of the industry described in the CaseStudy?\nGenerate a pargraph on it",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "bargaining_power_of_customers": {
+        "prompt": "What are the Bargaining Power of Customers of the industry described in the CaseStudy?\nGenerate a pargraph on it",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "competitive_rivalry": {
+        "prompt": "What is the Competitive Rivalry of the industry described in the CaseStudy?\nGenerate a pargraph on it",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "threat_of_substitution": {
+        "prompt": "What is the Thread of Substitution of the industry described in the CaseStudy?\nGenerate a pargraph on it",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "threat_of_new_entry": {
+        "prompt": "What is the Thread of New Entry of the industry described in the CaseStudy?\nGenerate a pargraph on it",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "political": {
+        "prompt": "I am doing a PESTEL Analysis. \nAnalyze the political aspects of the industry and generate a paragraph on it. ",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "economic": {
+        "prompt": "I am doing a PESTEL Analysis. \nAnalyze the economic aspects of the industry and generate a paragraph on it. ",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "social": {
+        "prompt": "I am doing a PESTEL Analysis. \nAnalyze the social aspects of the industry and generate a paragraph on it. ",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "technological": {
+        "prompt": "I am doing a PESTEL Analysis. \nAnalyze the technological aspects of the industry and generate a paragraph on it. ",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "environmental": {
+        "prompt": "I am doing a PESTEL Analysis. \nAnalyze the environmental aspects of the industry and generate a paragraph on it. ",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "legal": {
+        "prompt": "I am doing a PESTEL Analysis. \nAnalyze the legal aspects of the industry and generate a paragraph on it. ",
+        "file_scope": "global",
+        "selected_files": []
+      }
+    }
+  },
+  "c6111d2f-abaa-47be-9ed8-98a49bfab7ed": {
+    "id": "c6111d2f-abaa-47be-9ed8-98a49bfab7ed",
+    "name": "H&M",
+    "original_filename": "202511 Qs and guide HM.docx",
+    "upload_date": "2025-11-25T23:10:59.283640",
+    "fields_count": 4,
+    "slide_count": 0,
+    "fields": [
+      {
+        "name": "competitive_resources",
+        "template": "competitive_resources",
+        "description": "Analyze resources and capabilities of H&M. What are its threshold and distinctive resources and capabilities?",
+        "example": null
+      },
+      {
+        "name": "competitive_advantage",
+        "template": "competitive_advantage",
+        "description": "Does H&M have a competitive advantage? If so which of those resources and/or capabilities you feel could be potential sources of H&M competitive advantage?",
+        "example": null
+      },
+      {
+        "name": "strategy_design_alpha",
+        "template": "strategy_design_alpha",
+        "description": "What should H&M and CEO Karl-Johan Persson do to sustain and further strengthen H&M\u2019s competitive advantage? What should they do about areas that provide them with only temporary advantages and competitive parity?",
+        "example": null
+      },
+      {
+        "name": "strategy_design_beta",
+        "template": "strategy_design_beta",
+        "description": "What should H&M and CEO Karl-Johan Persson do to sustain and further strengthen H&M\u2019s competitive advantage?Are there areas where H&M need to develop further capabilities and if so in which areas/functions?",
+        "example": null
+      }
+    ],
+    "document_type": "docx",
+    "prompts_auto_generated": true,
+    "field_prompts": {
+      "competitive_resources": {
+        "prompt": "Document Type: Porter's Five Forces Analysis\nDocument Purpose: Porter's Five Forces Analysis\nField: 'competitive_resources'\nDescription: Analyze resources and capabilities of H&M. What are its threshold and distinctive resources and capabilities?\nExample: None\n\nInstructions: Generate insertion-ready, final plain-text content for a Porter's Five Forces report on H&M (Hennes & Mauritz). Do not ask clarifying questions or express uncertainty; do not use phrases such as 'I would need more information', 'Could you clarify', or similar. Make reasonable assumptions where data is missing and explicitly list up to four assumptions at the end.\n\nOutput format and structure (strict):\n- Heading: Competitive Resources and Capabilities (H&M)\n- Executive summary: 2-3 sentences summarizing overall resource profile.\n- Section A: Threshold resources \u2014 bullet list. For each resource provide: name; 1-sentence justification; one supporting metric or evidence (use 'approx.' when necessary).\n- Section B: Distinctive resources \u2014 bullet list. For each resource provide: name; 2-3 sentence explanation of distinctiveness; one supporting metric/evidence; specify which Porter force(s) this resource most affects (Supplier Power, Buyer Power, Threat of New Entrants, Threat of Substitutes, Competitive Rivalry).\n- Section C: Capabilities \u2014 two sublists (Threshold capabilities, Distinctive capabilities). For each capability include: name; brief description (1-2 sentences); one concrete example of execution; metric to measure it.\n- Section D: Strategic implications \u2014 3-5 concise bullets describing how these resources and capabilities influence H&M's Porter's Five Forces position and key vulnerabilities.\n- Section E: Assumptions \u2014 up to 4 explicit assumptions used in the analysis.\n\nTone and style: Professional, third-person, active voice. Plain text with bullet points and short paragraphs. Content must be ready for direct insertion into an executive Porter's Five Forces report. Target length: ~300-500 words. Be definitive and analytic; do not pose questions.",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "competitive_advantage": {
+        "prompt": "Document Type: Porter's Five Forces Analysis\nDocument Purpose: Porter's Five Forces Analysis\nField: 'competitive_advantage'\nDescription: Does H&M have a competitive advantage? If so which of those resources and/or capabilities you feel could be potential sources of H&M competitive advantage?\nExample: None\n\nInstructions: Using the content in {competitive_resources}, produce insertion-ready, final plain-text content that decisively states whether H&M has a competitive advantage and identifies which resources/capabilities are potential sources. Do not ask clarifying questions or express uncertainty; do not use phrases such as 'I would need more information' or 'Could you clarify'. Make reasonable assumptions where necessary and list up to three assumptions at the end.\n\nOutput format and structure (strict):\n- Heading: Competitive Advantage Assessment (H&M)\n- Verdict: One clear sentence stating: 'Verdict: H&M has a [sustained/conditional/temporary/no] competitive advantage in ...' Tie the phrase to items in {competitive_resources}.\n- Short rationale: 3-5 bullets linking the verdict to specific resources and capabilities from {competitive_resources} (quote resource/capability names exactly as used in {competitive_resources}).\n- Prioritized list (ranked 1-6) of potential sources of competitive advantage. For each source include:\n  - Resource/Capability name (as in {competitive_resources});\n  - How it creates advantage (2-3 sentences);\n  - Evidence/metric (use figures from {competitive_resources} where available, mark as 'approx.' if estimated);\n  - Sustainability assessment: classify as 'sustainable', 'conditional', or 'temporary' with 1-2 sentence justification;\n  - Which Porter force(s) it most mitigates or influences.\n- Three recommended immediate actions to protect or convert temporary advantages into more sustainable ones (each action must include owner and timeframe: 0-12 months or 1-3 years).\n- Concluding sentence on the strategic implication for H&M's Porter's Five Forces positioning.\n\nTone and style: Professional, third-person, active voice. Plain text with bullet and numbered lists. Content must be insertion-ready. Target length: ~300-600 words. Be definitive and analytic; do not ask questions.",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "strategy_design_alpha": {
+        "prompt": "Document Type: Porter's Five Forces Analysis\nDocument Purpose: Porter's Five Forces Analysis\nField: 'strategy_design_alpha'\nDescription: What should H&M and CEO Karl-Johan Persson do to sustain and further strengthen H&M\u2019s competitive advantage? What should they do about areas that provide them with only temporary advantages and competitive parity?\nExample: None\n\nInstructions: Using {competitive_resources} and {competitive_advantage}, generate insertion-ready, final plain-text strategic recommendations for H&M and CEO Karl-Johan Persson. Do not ask clarifying questions or express uncertainty; do not use phrases such as 'I would need more information' or 'Could you clarify'. Make reasonable assumptions where necessary and state up to three assumptions at the end.\n\nOutput format and structure (strict):\n- Heading: Strategy & Actions for Sustaining Competitive Advantage (H&M)\n- Executive summary: 2-3 sentences that state the recommended strategic direction and link to the competitive advantage found in {competitive_advantage}.\n- Strategic objective: One concise sentence aligning top management around the objective.\n- Prioritized strategic initiatives (6-8 items). For each initiative provide:\n  1) Initiative title;\n  2) Objective (one line) and explicit link to the resource(s)/capability(ies) named in {competitive_resources} and the advantage in {competitive_advantage};\n  3) Specific implementation steps (3-6 bullets) naming key functional owners (e.g., CEO, Head of Product, Head of Supply Chain, Head of Digital);\n  4) Timeline: Short (0-12 months) / Medium (1-3 years) / Long (3-5 years);\n  5) Estimated resource intensity (Low/Medium/High) and primary resource types required;\n  6) Expected impact on sustainability of advantage and primary KPIs to monitor.\n- Actions for areas that currently deliver only temporary advantage or parity: list 3-5 clear courses of action (invest, partner, divest, accept parity) with owner, timeframe, and KPIs.\n- Governance and measurement: propose 5 KPIs, reporting cadence, and decision triggers (e.g., scale, pause, stop).\n- Risks and mitigations: 3 concise bullets focused on strategic execution risks.\n\nTone and style: Professional, third-person, active voice. Plain text with numbered and bulleted lists, suitable for direct insertion in an executive strategy memo. Target length: ~500-900 words. Be action-oriented and specific; do not ask questions.",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "strategy_design_beta": {
+        "prompt": "Document Type: Porter's Five Forces Analysis\nDocument Purpose: Porter's Five Forces Analysis\nField: 'strategy_design_beta'\nDescription: What should H&M and CEO Karl-Johan Persson do to sustain and further strengthen H&M\u2019s competitive advantage?Are there areas where H&M need to develop further capabilities and if so in which areas/functions?\nExample: None\n\nInstructions: Based on {competitive_resources}, {competitive_advantage}, and {strategy_design_alpha}, produce insertion-ready, final plain-text content that identifies capability gaps and prescribes capability development initiatives for H&M. Do not ask clarifying questions or express uncertainty; do not use phrases such as 'I would need more information' or 'Could you clarify'. Make reasonable assumptions where required and list up to four key assumptions at the end.\n\nOutput format and structure (strict):\n- Heading: Capability Development Roadmap (H&M)\n- Executive summary: 2-3 sentences describing the most critical capability gaps to close for sustaining advantage.\n- Capability gaps mapping: list 4-6 capability gaps. For each gap include:\n  - Gap title;\n  - Current state (brief; reference {competitive_resources} where relevant);\n  - Desired state (clear capability outcome);\n  - Function(s) responsible;\n  - Priority (High/Medium/Low).\n- For each high-priority gap (minimum 3) provide a capability-building initiative with:\n  1) Initiative name and objective;\n  2) Core activities and milestones (3-6 bullets) with year-by-year milestones across a 3-year horizon;\n  3) Required investments and resources (people, technology, budget intensity: Low/Med/High);\n  4) KPIs to measure capability build (quantitative where possible) and target improvements;\n  5) Ownership and key dependencies;\n  6) Risks and mitigations.\n- 3-year capability development roadmap (textual timeline): Year 1, Year 2, Year 3 \u2014 top milestones and owners.\n- Resourcing strategy: recommended mix of hire vs. retrain vs. partner vs. acquire for each major capability area, with brief justification.\n- Implementation governance: recommended governance model and reporting cadence to CEO Karl-Johan Persson, including stop/go decision points and integration with the KPIs from {strategy_design_alpha}.\n\nTone and style: Professional, third-person, active voice. Plain text with numbered and bulleted lists; content must be insertion-ready into a strategy appendix and an executive briefing. Target length: ~600-1,000 words. Be concrete, prioritized, and implementation-focused; do not pose questions.",
+        "file_scope": "global",
+        "selected_files": []
+      }
+    }
+  },
+  "b123f2c0-f21d-4639-ab53-711169b179d9": {
+    "id": "b123f2c0-f21d-4639-ab53-711169b179d9",
+    "name": "Demo",
+    "original_filename": "Template DEMO.docx",
+    "upload_date": "2025-11-27T20:52:40.318453",
+    "fields_count": 4,
+    "slide_count": 0,
+    "fields": [
+      {
+        "name": "title",
+        "template": "title",
+        "description": "A catchy and striking title to capture the projects scope",
+        "example": null
+      },
+      {
+        "name": "date",
+        "template": "date",
+        "description": "todays date",
+        "example": null
+      },
+      {
+        "name": "competitive_resources",
+        "template": "competitive_resources",
+        "description": "Analyze resources and capabilities of H&M. What are its threshold and distinctive resources and capabilities?",
+        "example": null
+      },
+      {
+        "name": "competitive_advantage",
+        "template": "competitive_advantage",
+        "description": "Does H&M have a competitive advantage? If so which of those resources and/or capabilities you feel could be potential sources of H&M competitive advantage?",
+        "example": null
+      }
+    ],
+    "document_type": "docx",
+    "field_prompts": {
+      "title": {
+        "prompt": "Field: 'title'\nDescription: A catchy and striking title to capture the projects scope\nExample: None\n\nTask: Generate a single-line, insertion-ready title for a Porter's Five Forces Analysis document focused on H&M. The title should be professional, memorable, and clearly communicate the scope (analysis of H&M's strategic position via Porter's Five Forces).\n\nRequirements:\n- Output format: plain text, single line only (no surrounding quotes or labels).\n- Case and length: Title case (capitalize major words); 4\u201310 words; maximum 70 characters.\n- Tone: professional, concise, striking; suitable for a report cover or presentation slide.\n- Content: Include \"H&M\" and explicitly reference competitive forces, market position, or strategic outlook (e.g., 'forces', 'position', 'competitive', 'strategy').\n- Strict: Do not ask any questions or request clarification. Do not use phrases such as \"I would need more information\" or \"Could you clarify\". Produce the final insertion-ready title only.\n\nReturn exactly one line containing the title.",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "date": {
+        "prompt": "Field: 'date'\nDescription: todays date\nExample: None\n\nContext: This date will be used on the Porter's Five Forces Analysis titled '{title}'.\n\nTask: Output today's date in a single-line, insertion-ready format to appear on the document titled '{title}'.\n\nRequirements:\n- Output format: plain text, single line only, formatted as 'Month DD, YYYY' (e.g., November 27, 2025).\n- Tone: professional.\n- Strict: Do not ask questions or express uncertainty. Do not use phrases such as \"I would need more information\" or \"Could you clarify\". Produce today's date only \u2014 no extra words, labels, or punctuation.\n\nReturn exactly one line containing the date.",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "competitive_resources": {
+        "prompt": "Field: 'competitive_resources'\nDescription: Analyze resources and capabilities of H&M. What are its threshold and distinctive resources and capabilities?\nExample: None\n\nContext: Prepare this section as part of the Porter's Five Forces Analysis titled '{title}' dated {date}.\n\nTask: Generate a final, insertion-ready analysis of H&M's resources and capabilities that clearly distinguishes between threshold resources/capabilities and distinctive resources/capabilities.\n\nOutput requirements:\n- Output format: plain text with headings and bullet points. Use the following structure and strictly follow the order below:\n  1) Executive summary: 1\u20132 concise sentences summarizing the overall resources profile (total 25\u201340 words).\n  2) Threshold resources and capabilities: a bulleted list of 4\u20138 items. For each item provide the resource/capability name followed by one succinct sentence (15\u201325 words) explaining why it is a threshold requirement for competing in fast-fashion retail (e.g., scale, supply chain, retail footprint).\n  3) Distinctive resources and capabilities: a bulleted list of 3\u20136 items. For each item provide the resource/capability name followed by a 1\u20132 sentence justification (20\u201340 words) explaining what makes it distinctive, how it is difficult for competitors to replicate, and relevant evidence or manifestations (brand recognition, sourcing networks, digital platform, design pipeline, sustainability credentials, etc.).\n  4) Strategic implications for Porter's Five Forces: 5 short bullets (one per force) that connect the resources above to their likely effect on Supplier Power, Buyer Power, Threat of New Entrants, Threat of Substitutes, and Competitive Rivalry (10\u201325 words each).\n- Tone: professional, analytical, assertive. Use definitive language; do not ask questions or express uncertainty.\n- Facts and evidence: Use widely known, verifiable facts about H&M where appropriate; avoid inventing precise figures. If a specific data point or year is mentioned, label it (e.g., '2023') only if it is a commonly known fact.\n- Strict: Do not include citations, do not request clarification, and do not use phrases such as \"I would need more information\" or \"Could you clarify\".\n\nReturn only the outlined content (headings and bullets) in plain text ready to insert into the analysis.",
+        "file_scope": "global",
+        "selected_files": []
+      },
+      "competitive_advantage": {
+        "prompt": "Field: 'competitive_advantage'\nDescription: Does H&M have a competitive advantage? If so which of those resources and/or capabilities you feel could be potential sources of H&M competitive advantage?\nExample: None\n\nContext: Build this analysis on the resources/capabilities section provided in {competitive_resources} for the Porter's Five Forces Analysis titled '{title}' dated {date}.\n\nTask: Produce a final, insertion-ready assessment answering whether H&M has a competitive advantage and identify which resources and capabilities are potential sources of that advantage.\n\nOutput requirements:\n- Output format: plain text with the following ordered sections:\n  1) Direct answer (single line): 'Yes' or 'No' followed by one concise sentence (15\u201325 words) summarizing the verdict.\n  2) Resource-by-resource analysis: For each distinctive resource or capability named in {competitive_resources}, provide a bullet with the following sub-points in a single-line format separated by ' \u2014 ':\n     - Resource/capability name (exact text as used in {competitive_resources})\n     - VRIO/VRIN assessment: list which of the attributes (Valuable, Rare, Inimitable/Hard-to-imitate, Non-substitutable, Organized to capture value) apply\n     - One-sentence rationale (15\u201330 words) explaining why this resource could or could not generate a sustained competitive advantage\n     - Likelihood of sustaining advantage: High / Medium / Low\n     - One recommended strategic action (8\u201315 words) to protect or enhance this advantage\n    Example single-line bullet format: Resource Name \u2014 Valuable, Rare, Inimitable \u2014 Rationale sentence \u2014 Likelihood \u2014 Recommended action\n  3) Top priorities: 2\u20133 actionable, prioritized recommendations (each 10\u201318 words) for leadership to strengthen or convert the identified resources into a durable competitive advantage.\n  4) One-line strategic impact summary: 1 sentence describing how converting these resources into advantage would change H&M's position in terms of the five forces (15\u201330 words).\n- Tone: professional, decisive, and evidence-linked. Base judgments on the content of {competitive_resources} and widely known industry realities; do not invent unverifiable data.\n- Strict: Do not ask clarifying questions or express uncertainty. Do not use phrases such as \"I would need more information\" or \"Could you clarify\". Do not add any content outside the specified sections.\n\nReturn only the ordered sections in plain text, formatted exactly as specified.",
+        "file_scope": "global",
+        "selected_files": []
+      }
+    },
+    "prompts_auto_generated": true
+  }
+}

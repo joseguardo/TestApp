@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "template": "title",
+      "content": "Automated Presentation Generation Demo"
+    },
+    {
+      "template": "subtitle",
+      "content": "Created with PowerPoint Tools - 2024"
+    },
+    {
+      "template": "section_title",
+      "content": "Introduction to Automation"
+    },
+    {
+      "template": "body_text",
+      "content": "This presentation was automatically generated using the PowerPoint automation tools. The content was inserted while preserving all original formatting from the template, including fonts, colors, sizes, and alignment."
+    }
+  ]
+}

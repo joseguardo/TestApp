@@ -1,0 +1,151 @@
+/* Bubbles Background Container */
+.bubbles-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Color variations from the warm neutral palette */
+/* Color 1: Warm Beige */
+.bubbles-background.default .bubble.color-1 {
+  background: radial-gradient(circle at 30% 30%,
+    rgba(201, 181, 156, 0.18),
+    rgba(217, 207, 199, 0.09));
+  border: 1px solid rgba(201, 181, 156, 0.25);
+}
+
+/* Color 2: Soft Taupe */
+.bubbles-background.default .bubble.color-2 {
+  background: radial-gradient(circle at 30% 30%,
+    rgba(217, 207, 199, 0.18),
+    rgba(239, 233, 227, 0.09));
+  border: 1px solid rgba(217, 207, 199, 0.25);
+}
+
+/* Color 3: Muted Clay */
+.bubbles-background.default .bubble.color-3 {
+  background: radial-gradient(circle at 30% 30%,
+    rgba(193, 115, 102, 0.12),
+    rgba(201, 181, 156, 0.06));
+  border: 1px solid rgba(193, 115, 102, 0.18);
+}
+
+/* Color 4: Sage Green */
+.bubbles-background.default .bubble.color-4 {
+  background: radial-gradient(circle at 30% 30%,
+    rgba(107, 154, 123, 0.12),
+    rgba(201, 181, 156, 0.06));
+  border: 1px solid rgba(107, 154, 123, 0.18);
+}
+
+/* Color 5: Dusty Blue */
+.bubbles-background.default .bubble.color-5 {
+  background: radial-gradient(circle at 30% 30%,
+    rgba(91, 124, 153, 0.12),
+    rgba(201, 181, 156, 0.06));
+  border: 1px solid rgba(91, 124, 153, 0.18);
+}
+
+/* Color 6: Warm Sand */
+.bubbles-background.default .bubble.color-6 {
+  background: radial-gradient(circle at 30% 30%,
+    rgba(239, 233, 227, 0.18),
+    rgba(249, 248, 246, 0.09));
+  border: 1px solid rgba(217, 207, 199, 0.25);
+}
+
+/* Subtle variant - lighter colors for workflow pages */
+.bubbles-background.subtle .bubble.color-1 {
+  background: radial-gradient(circle at 30% 30%,
+    rgba(201, 181, 156, 0.09),
+    rgba(217, 207, 199, 0.04));
+  border: 1px solid rgba(201, 181, 156, 0.12);
+}
+
+.bubbles-background.subtle .bubble.color-2 {
+  background: radial-gradient(circle at 30% 30%,
+    rgba(217, 207, 199, 0.09),
+    rgba(239, 233, 227, 0.04));
+  border: 1px solid rgba(217, 207, 199, 0.12);
+}
+
+.bubbles-background.subtle .bubble.color-3 {
+  background: radial-gradient(circle at 30% 30%,
+    rgba(193, 115, 102, 0.06),
+    rgba(201, 181, 156, 0.03));
+  border: 1px solid rgba(193, 115, 102, 0.09);
+}
+
+.bubbles-background.subtle .bubble.color-4 {
+  background: radial-gradient(circle at 30% 30%,
+    rgba(107, 154, 123, 0.06),
+    rgba(201, 181, 156, 0.03));
+  border: 1px solid rgba(107, 154, 123, 0.09);
+}
+
+.bubbles-background.subtle .bubble.color-5 {
+  background: radial-gradient(circle at 30% 30%,
+    rgba(91, 124, 153, 0.06),
+    rgba(201, 181, 156, 0.03));
+  border: 1px solid rgba(91, 124, 153, 0.09);
+}
+
+.bubbles-background.subtle .bubble.color-6 {
+  background: radial-gradient(circle at 30% 30%,
+    rgba(239, 233, 227, 0.09),
+    rgba(249, 248, 246, 0.04));
+  border: 1px solid rgba(217, 207, 199, 0.12);
+}
+
+/* Apply backdrop filter to all bubbles */
+.bubbles-background.default .bubble {
+  backdrop-filter: blur(2px);
+}
+
+.bubbles-background.subtle .bubble {
+  backdrop-filter: blur(1px);
+}
+
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  animation: float linear infinite;
+  transition: transform 0.3s ease-out;
+  will-change: transform;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) translateX(0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.6;
+  }
+  90% {
+    opacity: 0.6;
+  }
+  100% {
+    transform: translateY(-100vh) translateX(20px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+/* Subtle variant has slower, more gentle animation */
+.bubbles-background.subtle .bubble {
+  animation-duration: 25s !important; /* Override inline styles for slower movement */
+}
+
+.bubbles-background.subtle @keyframes float {
+  10% {
+    opacity: 0.4;
+  }
+  90% {
+    opacity: 0.4;
+  }
+}

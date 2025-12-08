@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "template": "title",
+      "description": "Main title of the presentation",
+      "example": "Annual Report 2024"
+    },
+    {
+      "template": "subtitle",
+      "description": "Subtitle or date",
+      "example": "Q4 Financial Results"
+    },
+    {
+      "template": "section_title",
+      "description": null,
+      "example": null
+    },
+    {
+      "template": "body_text",
+      "description": "Main content of the slide",
+      "example": "This section covers our key findings and recommendations for the upcoming fiscal year."
+    }
+  ]
+}

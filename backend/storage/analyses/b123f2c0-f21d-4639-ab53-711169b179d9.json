@@ -1,0 +1,133 @@
+{
+  "template_path": "/Users/joseguardo/Desktop/NITIDO/testapps/pptxGeneration_alpha/backend/storage/templates/b123f2c0-f21d-4639-ab53-711169b179d9.docx",
+  "fields": [
+    {
+      "template": "title",
+      "description": "A catchy and striking title to capture the projects scope",
+      "example": null,
+      "style": {
+        "font_name": null,
+        "font_size": 16.0,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": "CENTER",
+        "line_spacing": null,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 6,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 6
+      },
+      "original_text": "<template: title, description: A catchy and striking title to capture the projects scope>"
+    },
+    {
+      "template": "date",
+      "description": "todays date",
+      "example": null,
+      "style": {
+        "font_name": null,
+        "font_size": 16.0,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": "CENTER",
+        "line_spacing": null,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 7,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 7
+      },
+      "original_text": "<template: date, description: todays date>"
+    },
+    {
+      "template": "competitive_resources",
+      "description": "Analyze resources and capabilities of H&M. What are its threshold and distinctive resources and capabilities?",
+      "example": null,
+      "style": {
+        "font_name": null,
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": "JUSTIFY",
+        "line_spacing": null,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 13,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 13
+      },
+      "original_text": "<template: competitive_resources, description:Analyze resources and capabilities of H&M. What are its threshold and distinctive resources and capabilities? >"
+    },
+    {
+      "template": "competitive_advantage",
+      "description": "Does H&M have a competitive advantage? If so which of those resources and/or capabilities you feel could be potential sources of H&M competitive advantage?",
+      "example": null,
+      "style": {
+        "font_name": null,
+        "font_size": null,
+        "bold": false,
+        "italic": false,
+        "underline": false,
+        "color_rgb": null,
+        "alignment": "JUSTIFY",
+        "line_spacing": null,
+        "space_before": null,
+        "space_after": null,
+        "left_indent": null,
+        "right_indent": null,
+        "first_line_indent": null
+      },
+      "paragraph_index": 16,
+      "location_type": "body",
+      "location_info": {
+        "para_index": 16
+      },
+      "original_text": "<template: competitive_advantage, description:Does H&M have a competitive advantage? If so which of those resources and/or capabilities you feel could be potential sources of H&M competitive advantage?>"
+    }
+  ],
+  "document_fields": {
+    "items": [
+      {
+        "template": "title",
+        "description": "A catchy and striking title to capture the projects scope",
+        "example": null
+      },
+      {
+        "template": "date",
+        "description": "todays date",
+        "example": null
+      },
+      {
+        "template": "competitive_resources",
+        "description": "Analyze resources and capabilities of H&M. What are its threshold and distinctive resources and capabilities?",
+        "example": null
+      },
+      {
+        "template": "competitive_advantage",
+        "description": "Does H&M have a competitive advantage? If so which of those resources and/or capabilities you feel could be potential sources of H&M competitive advantage?",
+        "example": null
+      }
+    ]
+  }
+}

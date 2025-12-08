@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Storage and temp files
+backend/storage/uploaded_files/*
+backend/storage/outputs/*
+!backend/storage/.gitkeep
+
+# Frontend build
+frontend/dist/
+frontend/.vite/
+
+# Docker
+*.dockerignore
+
+# Tools venv
+tools/venv/
