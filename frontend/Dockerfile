@@ -26,14 +26,18 @@ RUN npm run build
 # Stage 2: Serve with nginx
 FROM nginx:1.25-alpine
 
-# Copy custom nginx configuration
-COPY frontend/nginx.conf /etc/nginx/conf.d/default.conf
+# Copy custom nginx configuration as template
+COPY frontend/nginx.conf /etc/nginx/conf.d/default.conf.template
+
+# Copy startup script
+COPY frontend/start.sh /start.sh
+RUN chmod +x /start.sh
 
 # Copy built files from builder stage
 COPY --from=builder /build/dist /usr/share/nginx/html
 
-# Expose port 80
-EXPOSE 80
+# Railway will set PORT dynamically
+ENV PORT=80
 
-# Start nginx
-CMD ["nginx", "-g", "daemon off;"]
+# Start nginx with PORT substitution
+CMD ["/start.sh"]
